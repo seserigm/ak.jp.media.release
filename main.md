@@ -159,6 +159,7 @@ date: 2026-12-08
     - [261028 生息演算「新たな礎」](#261028-生息演算新たな礎)
     - [261116 コラボイベント モンスターハンター「泡影を穿つ碧雷」](#261116-コラボイベント-モンスターハンター泡影を穿つ碧雷)
     - [261123 クエストイベント「ポジションサッカー選手権」](#261123-クエストイベントポジションサッカー選手権)
+    - [261210 クエストイベント「危機契約#5」](#261210-クエストイベント危機契約5)
 
 # 分類
 
@@ -1300,3 +1301,7 @@ date: 2026-12-08
 * 261126 [MV 「Secret Escape」 Simone Torres](https://www.youtube.com/watch?v=_oKl3sknzns)
 * 261204 [MV 「When Summer's Gone」 Peach Illusion](https://www.youtube.com/watch?v=6BrI56JVPe0)
 * 261204 [漫画: 途次漫録：大将軍、出撃！](https://www.arknights.jp/comic?name=%E9%80%94%E6%AC%A1%E6%BC%AB%E9%8C%B2%EF%BC%9A%E5%A4%A7%E5%B0%86%E8%BB%8D%E3%80%81%E5%87%BA%E6%92%83%EF%BC%81)
+
+### 261210 クエストイベント「危機契約#5」
+
+- [イベントPV](https://www.youtube.com/watch?v=yYOeumGeAR0)
