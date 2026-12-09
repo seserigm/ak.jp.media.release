@@ -1,6 +1,8 @@
 ---
-title: "アークナイツのイベントごとのPV・MV・漫画・ポストまとめ"
-author: "seserigm"
+title: "ak.jp.media.release"
+description: "友人（アークナイツ後発プレイヤー）に向けて、散逸しているPV・MV・漫画・ポストなどの副読物へのリンクを、リリース時系列に沿ってイベントごとにまとめたもの。"
+author: seserigm
+date: 2026-12-08
 ---
 
 # 目次
@@ -1062,6 +1064,7 @@ author: "seserigm"
 - [イベントPV](https://www.youtube.com/watch?v=Q4OlH0unAkU)
 - [アニメPV](https://www.youtube.com/watch?v=l9XLEnnyvwM)
 - [復刻 アニメPV](https://www.youtube.com/watch?v=WKKd6YCSNto)
+- [X: 守人の三つの昼夜](https://x.com/ArknightsStaff/status/1966079902777815530)
 
 ### 250904 クエストイベント「協心競技＃1」
 
@@ -1075,6 +1078,9 @@ author: "seserigm"
 - [アニメPV：ケルシー](https://www.youtube.com/watch?v=ZPjH4oIUik8)
 - [アニメPV：アーミヤ](https://www.youtube.com/watch?v=fHvT59Mmch4)
 - [MV Mon3tr 「Skeletal Wings」 ADÀI宋黛霆](https://www.youtube.com/watch?v=uNT8Gn5L2TY)
+- [漫画: 行動予備隊A1](https://arknights.jp/comic?name=%E8%A1%8C%E5%8B%95%E4%BA%88%E5%82%99%E9%9A%8AA1)
+- [X: ロドス新本部建設工事記録](https://x.com/ArknightsStaff/status/1972556958164258890)
+- ※注意 [大陸版イースターエッグ解説](https://www.youtube.com/watch?v=h0WseEqX3qQ&t=2s)
 
 * 250925 [MV サルカズ 「From Ash to Fire」 Bleeding Fingers](https://www.youtube.com/watch?v=Cv6w2e_WAq8)
 
@@ -1094,6 +1100,7 @@ author: "seserigm"
 - [MV 新約エクシア 「Heavenly Me」 AIYUE blessed : 理名](https://www.youtube.com/watch?v=Or2QvX8lj3A)
 - [MV サンクタミキサー 「Still the Same」 Chad Reisser](https://www.youtube.com/watch?v=s4wIc1-LHks)
 - [スペシャルPV「夢から覚めて」](https://www.youtube.com/watch?v=yYSNkmq6G_I)
+- [X: 「聖徒行記」追記](https://x.com/ArknightsStaff/status/1982719623985590327)
 
 ### 251030 クエストイベント「鋒矢突破#1 無機物」
 
@@ -1105,6 +1112,8 @@ author: "seserigm"
 - [イベントPV](https://www.youtube.com/watch?v=cNrDCbdCeAU)
 - [アニメPV](https://www.youtube.com/watch?v=wKJfqZ81dXM)
 - [MV トラゴーディア 「The After」 Chris Mann (ft. SageXPrice)](https://www.youtube.com/watch?v=xRrW9zvmtC8)
+- [漫画: 序言組曲：クリムゾンソリティア](https://www.arknights.jp/comic?name=%E5%BA%8F%E8%A8%80%E7%B5%84%E6%9B%B2%EF%BC%9A%E3%82%AF%E3%83%AA%E3%83%A0%E3%82%BE%E3%83%B3%E3%82%BD%E3%83%AA%E3%83%86%E3%82%A3%E3%82%A2)
+- [X: 追加調査報告](https://x.com/ArknightsStaff/status/1993907647284957614)
 
 * 251124 [MV 「Grow on My Time」 Gracie Van Brunt](https://www.youtube.com/watch?v=iC8tS89s0Mg)
 
@@ -1118,6 +1127,8 @@ author: "seserigm"
 
 - ★[特別PV「炎：界園参観の心得」](https://www.youtube.com/watch?v=ZwC_vIfcquw)
 - [イベントPV](https://www.youtube.com/watch?v=OehsOJO2Yaw)
+- [漫画: 暮歳閑談：これは平凡な人生](https://www.arknights.jp/comic?name=%E6%9A%AE%E6%AD%B3%E9%96%91%E8%AB%87%EF%BC%9A%E3%81%93%E3%82%8C%E3%81%AF%E5%B9%B3%E5%87%A1%E3%81%AA%E4%BA%BA%E7%94%9F)
+- [X: 石語千山](https://x.com/ArknightsStaff/status/2006968701267095650)
 
 * 251217 [太鼓の達人コラボPV](https://www.youtube.com/watch?v=cjvl6fvZ4kg)
 
@@ -1141,6 +1152,7 @@ author: "seserigm"
 - [斬業ホシグマ ティザーPV](https://www.youtube.com/watch?v=ACBMlt8Ba5o)
 - [MV 斬業ホシグマ 「Undaunted」 KAMIA](https://www.youtube.com/watch?v=pUAYFfbq8bM)
 - [MV ハルカ 「Little Wish」 Sincere](https://www.youtube.com/watch?v=0N5EIGecLyE)
+- [X: 奇譚新報](https://x.com/ArknightsStaff/status/2016738085934080488)
 
 ### 260123 クエストイベント「危機契約#4 弧光」
 
@@ -1166,12 +1178,15 @@ author: "seserigm"
 - [PV](https://www.youtube.com/watch?v=Wv8btDIlG7o)
 - [アニメPV](https://www.youtube.com/watch?v=APhjXm7Qqz4)
 - [アニメPV アーミヤ](https://www.youtube.com/watch?v=ugl8JqMG7rY)
-- [MV 「Sealed」 Talyr Renee](https://www.youtube.com/watch?v=Ho1XlbldBqw)
+- [MV Mantra 「Sealed」 Talyr Renee](https://www.youtube.com/watch?v=Ho1XlbldBqw)
 - [MV Raidian 「Paper Boat」 Maria Landi](https://www.youtube.com/watch?v=6j39zgjYQtU)
+- [漫画: エリートオペレーター：出帆](https://arknights.jp/comic?name=%E3%82%A8%E3%83%AA%E3%83%BC%E3%83%88%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%EF%BC%9A%E5%87%BA%E5%B8%86)
+- [X: ウルサス近況報告](https://x.com/ArknightsStaff/status/2037786770398736566)
 
 ### 260401 エイプリルフール
 
 - [『ARK no NIGHTS』Coming On 2026.04.01](https://www.youtube.com/watch?v=0GvoTmn8-00)
+- [X: レユニオン内部資料 ロドス篇](https://x.com/ArknightsStaff/status/2039266526872707177)
 
 ### 260401 クエストイベント「協心競技＃2」
 
@@ -1188,6 +1203,7 @@ author: "seserigm"
 - [MV 聖聆プラマニクス 「氷祈」 早見沙織](https://www.youtube.com/watch?v=g_8g_mIkrBE)
 - [MV 凛御シルバーアッシュ 「The Walk」 Monster Siren Records](https://www.youtube.com/watch?v=Pe7Nb3zOw7o)
 - [MV 溯光アステジーニ 「Stardust on Me」 enney](https://www.youtube.com/watch?v=lzEPbTWlB7o)
+- [X: ライン生命観測ステーション研究報告](https://x.com/ArknightsStaff/status/2047239063636443621)
 
 ### 260428 クエストイベント「堅守協定：盟約」
 
@@ -1198,6 +1214,7 @@ author: "seserigm"
 - [イベントPV](https://www.youtube.com/watch?v=_nL507ABPes)
 - [アニメPV](https://www.youtube.com/watch?v=c9HakEWGL1g)
 - [MV 「Just Another Inch Higher」 Alexander Rudd](https://www.youtube.com/watch?v=_ftQZ-GZBuE)
+- [X: 驚愕！全クルビア注目の「プロペラパラダイス」は今！](https://x.com/ArknightsStaff/status/2060964494042665117)
 
 * 260617 [MV 「Summer Fizz Pop」 Mae Tabuchi](https://www.youtube.com/watch?v=fBgbl8585DU)
 
@@ -1207,8 +1224,9 @@ author: "seserigm"
 - [イベントPV](https://www.youtube.com/watch?v=l3PM3LP8NRA)
 - [アニメPV](https://www.youtube.com/watch?v=l5FIZg6_KWQ)
 - [MV ティティ 「Wanna Know Me? (Too Bad)」 Luke Shrestha / Simon Jay / Brooke Williams](https://www.youtube.com/watch?v=VnhDWu1lqyQ)
+- [X: 学院生たちの余暇](https://x.com/ArknightsStaff/status/2072243817906917723)
 
-* [リラックマコラボPV](https://www.youtube.com/watch?v=soCWs2kxH1Y)
+* 260704 [リラックマコラボPV](https://www.youtube.com/watch?v=soCWs2kxH1Y)
 
 ### 260716 サイドストーリー「辞歳行」
 
@@ -1220,6 +1238,8 @@ author: "seserigm"
 - [MV 赤刃明霄チェン 「TIE HUA FEI」 Mili](https://www.youtube.com/watch?v=gijifyJNgZE)
 - [MV ウァン 「The Nameless Gambit」 拾贰12](https://www.youtube.com/watch?v=a2F_5y50kmI)
 - [MV 「Spring Comes to Town」郭放东](https://www.youtube.com/watch?v=tMp1hZjuJ6o)
+- [漫画: 暮歳閑談：ささ団円の時](https://www.arknights.jp/comic?name=%E6%9A%AE%E6%AD%B3%E9%96%91%E8%AB%87%EF%BC%9A%E3%81%95%E3%81%95%E5%9B%A3%E5%86%86%E3%81%AE%E6%99%82)
+- [X: クルースの炎国スタンプ帳](https://x.com/ArknightsStaff/status/2083447639874666940)
 
 ### 260730
 
@@ -1235,6 +1255,8 @@ author: "seserigm"
 - [アニメPV](https://www.youtube.com/watch?v=GtjIj78AJ_8)
 - [MV ベッローネ 「Oath」 Elijah Ford](https://www.youtube.com/watch?v=X4Jdl1AM4Mk)
 
+* 260817 [漫画: 途次漫録：王権の金貨](https://www.arknights.jp/comic?name=%E9%80%94%E6%AC%A1%E6%BC%AB%E9%8C%B2%EF%BC%9A%E7%8E%8B%E6%A8%A9%E3%81%AE%E9%87%91%E8%B2%A8)
+
 ### 260916 サイドストーリー「人々、我々」
 
 - ★[特別PV「ウルサス：偉大なる者たち」](https://www.youtube.com/watch?v=q1jEkbaMzco)
@@ -1242,6 +1264,7 @@ author: "seserigm"
 - [アニメPV](https://www.youtube.com/watch?v=nDBG09QcEqc)
 - [MV 怒潮ズィマー 「One Fight」 JULAIAH ZHUKOVA](https://www.youtube.com/watch?v=Tv3eHr_LRUo)
 - [MV ヴィイ 「Don't Miss It」 Clay Agnew/Timur Bekbosunov](https://www.youtube.com/watch?v=Vz-vVPuX8Gc)
+- [X: 学生連合大会記録](https://x.com/ArknightsStaff/status/2103756468566831199)
 
 * [MV Friston-3 「In Due Time」 Stephen Van Dorn](https://www.youtube.com/watch?v=Vz-vVPuX8Gc)
 
@@ -1257,6 +1280,8 @@ author: "seserigm"
 - [MV ケルシー・エスペランタ 「Innocence」 ユリカリパブリック](https://www.youtube.com/watch?v=m4-xvRnpy_o)
 - [MV クロージャ 「All by My Design」 Nina Storey](https://www.youtube.com/watch?v=p-9Pb4NlNrE)
 - [MV ケルシー・エスペランタ 「Innocence (Cover)」 日笠陽子](https://www.youtube.com/watch?v=-88onn4e4yo)
+- [X: ゼルグラード通信](https://x.com/ArknightsStaff/status/2113556036732825782)
+- [漫画: 序言組曲：一筋の足跡](https://www.arknights.jp/comic?name=%E5%BA%8F%E8%A8%80%E7%B5%84%E6%9B%B2%EF%BC%9A%E4%B8%80%E7%AD%8B%E3%81%AE%E8%B6%B3%E8%B7%A1)
 
 ### 261028 生息演算「新たな礎」
 
@@ -1272,5 +1297,6 @@ author: "seserigm"
 
 - [イベントPV](https://www.youtube.com/watch?v=CHwtYZto5vI)
 
-* [MV 「Secret Escape」 Simone Torres](https://www.youtube.com/watch?v=_oKl3sknzns)
-* [MV 「When Summer's Gone」 Peach Illusion](https://www.youtube.com/watch?v=6BrI56JVPe0)
+* 261126 [MV 「Secret Escape」 Simone Torres](https://www.youtube.com/watch?v=_oKl3sknzns)
+* 261204 [MV 「When Summer's Gone」 Peach Illusion](https://www.youtube.com/watch?v=6BrI56JVPe0)
+* 261204 [漫画: 途次漫録：大将軍、出撃！](https://www.arknights.jp/comic?name=%E9%80%94%E6%AC%A1%E6%BC%AB%E9%8C%B2%EF%BC%9A%E5%A4%A7%E5%B0%86%E8%BB%8D%E3%80%81%E5%87%BA%E6%92%83%EF%BC%81)
