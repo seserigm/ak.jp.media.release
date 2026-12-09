@@ -122,43 +122,39 @@ author: "seserigm"
     - [250605 サイドストーリー「白き海の彼方へ」：イベリア/エーギル/ソーンズ](#250605-サイドストーリー白き海の彼方へイベリアエーギルソーンズ)
     - [250610 クエストイベント「視像博物館」](#250610-クエストイベント視像博物館)
     - [250717 サイドストーリー「相見歓」：炎国/歳/ブレイズ](#250717-サイドストーリー相見歓炎国歳ブレイズ)
-    - [250725 PV「INVESTIGATED TERRA」公開](#250725)
-    - [250807 特殊行動記録「また明日」](250807-特殊行動記録「また明日」)
-    - [250814 クエストイベント「危機契約#3 浄罪」](250814-クエストイベント「危機契約#3-浄罪」)
-    - [250828 サイドストーリー「挽歌が灰に還る時」](250828-サイドストーリー「挽歌が灰に還る時」)
-    - [250904 クエストイベント「協心競技＃1」](250904-クエストイベント「協心競技＃1」)
-    - [250916 メインテーマ 第十五章「解離結合」](250916-メインテーマ-第十五章「解離結合」)
-    - [251014 クエストイベント「デュエルチャンネル：グリーングラスシティ」](251014-クエストイベント「デュエルチャンネル：グリーングラスシティ」)
-    - [251014 サイドストーリー「命ある者の旅」](251014-サイドストーリー「命ある者の旅」)
-    - [251030 クエストイベント「鋒矢突破#1 無機物」](251030-クエストイベント「鋒矢突破#1-無機物」)
-    - [251113 サイドストーリー「緋染めのビロード」](251113-サイドストーリー「緋染めのビロード」)
-    - [251120 クエストイベント「導灯の試練＃5」](251120-クエストイベント「導灯の試練＃5」)
-    - [251211 サイドストーリー「鏡中集」](251211-サイドストーリー「鏡中集」)
+    - [250725 PV 「INVESTIGATED TERRA」公開](#250725)
+    - [250807 特殊行動記録「また明日」](#250807-特殊行動記録「また明日」)
+    - [250814 クエストイベント「危機契約#3 浄罪」](#250814-クエストイベント「危機契約#3-浄罪」)
+    - [250828 サイドストーリー「挽歌が灰に還る時」](#250828-サイドストーリー「挽歌が灰に還る時」)
+    - [250904 クエストイベント「協心競技＃1」](#250904-クエストイベント「協心競技＃1」)
+    - [250916 メインテーマ 第十五章「解離結合」](#250916-メインテーマ-第十五章「解離結合」)
+    - [251014 クエストイベント「デュエルチャンネル：グリーングラスシティ」](#251014-クエストイベント「デュエルチャンネル：グリーングラスシティ」)
+    - [251014 サイドストーリー「命ある者の旅」](#251014-サイドストーリー「命ある者の旅」)
+    - [251030 クエストイベント「鋒矢突破#1 無機物」](#251030-クエストイベント「鋒矢突破#1-無機物」)
+    - [251113 サイドストーリー「緋染めのビロード」](#251113-サイドストーリー「緋染めのビロード」)
+    - [251120 クエストイベント「導灯の試練＃5」](#251120-クエストイベント「導灯の試練＃5」)
+    - [251211 特殊行動記録「鏡中集」](#251211-特殊行動記録「鏡中集」)
   - [2026](#2026)
     - [260116 6周年](#260116-6周年)
-    - [260116 サイドストーリー「墟」](260116-サイドストーリー「墟」)
-    - [260123 クエストイベント「危機契約#4 弧光」](260123-クエストイベント「危機契約#4-弧光」)
-    - [260203 クエストイベント「デュエルチャンネル：ハニーデューシティ」](260203-クエストイベント「デュエルチャンネル：ハニーデューシティ」)
-    - [260210 コラボイベント BanG Dream! Ave Mujica「安らかな譫言」](260210-コラボイベント-BanG-Dream!-Ave-Mujica「安らかな譫言」)
-    - [260306 クエストイベント「再建画策」](260306-クエストイベント「再建画策」)
-    - [260319 メインテーマ 第十六章「」](260319-メインテーマ-第十六章「」)
-    - [260401 クエストイベント「協心競技＃2」](260401-クエストイベント「協心競技＃2」)
-    - [260414 サイドストーリー「聖山降臨1101」](260414-サイドストーリー「聖山降臨1101」)
-    - [260428 クエストイベント「堅守協定：盟約」](260428-クエストイベント「堅守協定：盟約」)
-    - [260521 「約束されざる地」](260521-「約束されざる地」)
-    - [260611 クエストイベント「導灯の試練＃6」](260611-クエストイベント「導灯の試練＃6」)
-    - [260622 サイドストーリー「アテヌス復讐記」](260622-サイドストーリー「アテヌス復讐記」)
-    - [260706 統合戦略「歳の界園志異」実装](260706-統合戦略「歳の界園志異」実装)
-    - [260716 サイドストーリー「辞歳行」](260716-サイドストーリー「辞歳行」)
-    - [260730 クエストイベント「鋒矢突破＃2」](260730-クエストイベント「鋒矢突破＃2」)
-    - [260813 「十字路」](260813-「十字路」)
-    - [260820 クエストイベント「堅守協定：盟約(後期)」](260820-クエストイベント「堅守協定：盟約(後期)」)
-    - [260916 サイドストーリー「人々、我々」](260916-サイドストーリー「人々、我々」)
-    - [260923 クエストイベント「デュエルチャンネル：アイビーヴァインシティ」](260923-クエストイベント「デュエルチャンネル：アイビーヴァインシティ」)
-    - [261014 メインテーマ 第十七章「」](261014-メインテーマ-第十七章「」)
-    - [261028 生息演算「新たな礎」](261028-生息演算「新たな礎」)
-    - [261116 コラボイベント モンスターハンター「泡影を穿つ碧雷」](261116-コラボイベント-モンスターハンター「泡影を穿つ碧雷」)
-    - [261123 クエストイベント「ポジションサッカー選手権」](261123-クエストイベント「ポジションサッカー選手権」)
+    - [260116 サイドストーリー「墟」](#260116-サイドストーリー「墟」)
+    - [260123 クエストイベント「危機契約#4 弧光」](#260123-クエストイベント「危機契約#4-弧光」)
+    - [260210 コラボイベント BanG Dream! Ave Mujica「安らかな譫言」](#260210-コラボイベント-BanG-Dream!-Ave-Mujica「安らかな譫言」)
+    - [260306 クエストイベント「再建画策」](#260306-クエストイベント「再建画策」)
+    - [260319 メインテーマ 第十六章「」](#260319-メインテーマ-第十六章「」)
+    - [260401 クエストイベント「協心競技＃2」](#260401-クエストイベント「協心競技＃2」)
+    - [260414 サイドストーリー「聖山降臨1101」](#260414-サイドストーリー「聖山降臨1101」)
+    - [260428 クエストイベント「堅守協定：盟約」](#260428-クエストイベント「堅守協定：盟約」)
+    - [260622 サイドストーリー「アテヌス復讐記」](#260622-サイドストーリー「アテヌス復讐記」)
+    - [260706 統合戦略「歳の界園志異」](#260706-統合戦略「歳の界園志異」)
+    - [260716 サイドストーリー「辞歳行」](#260716-サイドストーリー「辞歳行」)
+    - [260730 PV 「TERRA IN SIGHT:PORTENTS」 公開](#260730)
+    - [260730 クエストイベント「鋒矢突破＃2」](#260730-クエストイベント「鋒矢突破＃2」)
+    - [260813 特殊行動記録「十字路」](#260813-特殊行動記録「十字路」)
+    - [260916 サイドストーリー「人々、我々」](#260916-サイドストーリー「人々、我々」)
+    - [261014 メインテーマ 第十七章「相変臨界」](#261014-メインテーマ-第十七章「相変臨界」)
+    - [261028 生息演算「新たな礎」](#261028-生息演算「新たな礎」)
+    - [261116 コラボイベント モンスターハンター「泡影を穿つ碧雷」](#261116-コラボイベント-モンスターハンター「泡影を穿つ碧雷」)
+    - [261123 クエストイベント「ポジションサッカー選手権」](#261123-クエストイベント「ポジションサッカー選手権」)
 
 # 分類
 
@@ -167,12 +163,12 @@ author: "seserigm"
 - **サイドストーリー**  
   本編に深く関わるものもあるため、メインテーマと併せて公開順に読むのをおすすめ。2023.11の「孤星」からXのポストに副読物を添えるようになった（それ以前のイベントにXへのリンクがある場合は復刻時に追加されたもの）
 - **特殊行動記録**  
-  戦闘ステージのないオムニバスストーリー群。近い時期のメインテーマやサイドストーリーを補完するものが多い印象。
+  戦闘ステージのないオムニバスストーリー群。近い時期のメインテーマやサイドストーリーの、導入や補完としての役割をもつものが多い
 - **コラボイベント**  
   シナリオありのものは、これまでにレインボーシックスシージ(2回)・羅小黒戦記・モンスターハンター(2回)・ダンジョン飯・AveMusica などがある。※ホーム>情報>興行事業実録（読めるのはクリア済のみ）  
   シナリオがなく家具やコーデだけのコラボもある
 - **クエストイベント**  
-  シナリオの無い高難度クエストや特殊クエストなどのイベント。具体的なことはよくわからないのにPVがいちいちかっこいい。
+  シナリオの無い高難度クエストや特殊クエストなどのイベント。具体的なことはよくわからないがPVはかっこいい
 - ★  
   たびたび公開される世界観理解の一助となるPV。イベントに併せて公開されているものはイベントを始めるタイミングで、それ以外はメインの進行度に合わせて見るのをおすすめ。
 
@@ -605,7 +601,7 @@ author: "seserigm"
 
 - [イベントPV](https://www.youtube.com/watch?v=vG82emT59mg)
 
-* 230214 バレンタインデー [特別動画 ケオベとバレンタイン](https://www.youtube.com/watch?v=BEsWEWeVJyU&t=2s)
+* 230214 バレンタインデー [特別動画 ケオベとバレンタイン](https://www.youtube.com/watch?v=BEsWEWeVJyU)
 
 ### 230217 特殊行動記録「未完の断章」
 
@@ -614,7 +610,7 @@ author: "seserigm"
 
 ### 230314 サイドストーリー「翠玉の夢」 クルビア/ライン生命
 
-- ★[特別PV「ライン生命:アクセス」](https://www.youtube.com/watch?v=xyHMJWrFnM4&t=144s)
+- ★[特別PV「ライン生命:アクセス」](https://www.youtube.com/watch?v=xyHMJWrFnM4)
 - [イベントPV](https://www.youtube.com/watch?v=wf7thwToSXU)
 - [アニメPV アステジーニ](https://www.youtube.com/watch?v=gRvEZFfdRt8)
 - [アニメPV ドロシー](https://www.youtube.com/watch?v=PE6dOVKaGow)
@@ -800,7 +796,7 @@ author: "seserigm"
 
 ### 240401 エイプリルフール
 
-- [特別動画](https://www.youtube.com/watch?v=8VKktdF1bkw&t=99s)
+- [特別動画](https://www.youtube.com/watch?v=8VKktdF1bkw)
 - [X: 天才UのユアLiveニュース](https://x.com/ArknightsStaff/status/1774697953225253093)
 - [X: 天才Uちゃん 初回配信アーカイブ](https://x.com/ArknightsStaff/status/1774663193803346178)
 
@@ -902,7 +898,7 @@ author: "seserigm"
 - [ウィシャデル スペシャルPV](https://www.youtube.com/watch?v=2e9KYTn_1l0)
 - [MV ウィシャデル 「Arsonist」 X. ARI & Substantial](https://www.youtube.com/watch?v=BuYu6yXAXQg)
 - [MV ロゴス 「Whistle Stop」 Emmanuel Ventura-Cruess](https://www.youtube.com/watch?v=uhmyFUvJzns)
-- [オリジナルアニメーション「The Daggers' Inheritors」](https://www.youtube.com/watch?v=tTSi8ePnRcg&t=13s)
+- [オリジナルアニメーション「The Daggers' Inheritors」](https://www.youtube.com/watch?v=tTSi8ePnRcg)
 - [ドクターへのサプライズ](https://www.youtube.com/watch?v=E7Lgl-HMK24)
 - [MV アーミヤ 「Echoism」 Casey Lee Williams](https://www.youtube.com/watch?v=TVb_SmMZUZk)
 - [MV シヴィライト・エテルナ 「Unchanging wish」 南里侑香](https://www.youtube.com/watch?v=_H4zpZTAtzk)
@@ -914,9 +910,9 @@ author: "seserigm"
 ### 241203 エピソード「生存航路」：イベリア/アビサル/エーギル
 
 - ★[特別PV「エーギル：ガイダンス」](https://www.youtube.com/watch?v=96qlsI0023I)
-- [イベントPV](https://www.youtube.com/watch?v=H-0CnQZhpUY&t=1s)
+- [イベントPV](https://www.youtube.com/watch?v=H-0CnQZhpUY)
 - [アニメPV](https://www.youtube.com/watch?v=Y2cpc-WWO8w)
-- [復刻 アニメPV](https://www.youtube.com/watch?v=i8FxhnA0cPw&pp=0gcJCbIIAYcqIYzv)
+- [復刻 アニメPV](https://www.youtube.com/watch?v=i8FxhnA0cPw)
 - [MV ウルピアヌス 「Vows of the Sea」 Colm R. McGuinness](https://www.youtube.com/watch?v=bQuKusUNEPc)
 - [MV 「Mare Natus」 Chris Brocato](https://www.youtube.com/watch?v=kWPzWeZJzH8)
 - [X: 文献『生活の死』に寄せられたコメントと討論](https://x.com/ArknightsStaff/status/1867087720994230316)
@@ -1062,7 +1058,7 @@ author: "seserigm"
 ### 250828 サイドストーリー「挽歌が灰に還る時」
 
 - [イベントPV](https://www.youtube.com/watch?v=Q4OlH0unAkU)
-- [アニメPV](https://www.youtube.com/watch?v=l9XLEnnyvwM&pp=0gcJCbIIAYcqIYzv)
+- [アニメPV](https://www.youtube.com/watch?v=l9XLEnnyvwM)
 - [復刻 アニメPV](https://www.youtube.com/watch?v=WKKd6YCSNto)
 
 ### 250904 クエストイベント「協心競技＃1」
@@ -1090,7 +1086,7 @@ author: "seserigm"
 - [イベントPV](https://www.youtube.com/watch?v=48qZLsJYax0)
 - [アニメPV](https://www.youtube.com/watch?v=xiC0pTtrgos)
 - [復刻 アニメPV](https://www.youtube.com/watch?v=7A9XWVbdQHE)
-- [新約エクシア ティザーPV](https://www.youtube.com/watch?v=mjv-TyiVP-g&t=1s)
+- [新約エクシア ティザーPV](https://www.youtube.com/watch?v=mjv-TyiVP-g)
 - [MV レミュアン 「Sanctuary Inside」 Kat Kennedy](https://www.youtube.com/watch?v=G23a-KjH3f0)
 - [MV 新約エクシア 「Halo of hope」 石見舞菜香](https://www.youtube.com/watch?v=PTaKX_ncPaU)
 - [MV 新約エクシア 「Heavenly Me」 AIYUE blessed : 理名](https://www.youtube.com/watch?v=Or2QvX8lj3A)
@@ -1110,7 +1106,7 @@ author: "seserigm"
 
 * 251124 [MV 「Grow on My Time」 Gracie Van Brunt](https://www.youtube.com/watch?v=iC8tS89s0Mg)
 
-### 251211 サイドストーリー「鏡中集」
+### 251211 特殊行動記録「鏡中集」
 
 - [イベントPV](https://www.youtube.com/watch?v=1_qYuvwvCqE)
 - [アニメPV](https://www.youtube.com/watch?v=E5noqZqLSX0)
@@ -1148,13 +1144,10 @@ author: "seserigm"
 
 - [イベントPV](https://www.youtube.com/watch?v=ck1SVBP8BtI)
 
-### 260203 クエストイベント「デュエルチャンネル：ハニーデューシティ」
-
 ### 260210 コラボイベント BanG Dream! Ave Mujica「安らかな譫言」
 
 - [アナウンスPV](https://www.youtube.com/watch?v=ZVSVQc81r9U)
 - [イベントPV](https://www.youtube.com/watch?v=xnx_WHMl2tQ)
-- [](https://www.youtube.com/watch?v=JwNS-YBT8Pg)
 - [MV 「碧い瞳の中に」 Ave Mujica](https://www.youtube.com/watch?v=vBSWbEjIuTU)
 - [MV 「碧い瞳の中に(Live)」 Ave Mujica](https://www.youtube.com/watch?v=llgAgsap7B8)
 - [スペシャルステージ「KiLLKiSS (Covered by ロドスバンドガールズ)」 ヴィグナ(下田麻美)](https://www.youtube.com/watch?v=JwNS-YBT8Pg)
@@ -1226,7 +1219,7 @@ author: "seserigm"
 - [MV ウァン 「The Nameless Gambit」 拾贰12](https://www.youtube.com/watch?v=a2F_5y50kmI)
 - [MV 「Spring Comes to Town」郭放东](https://www.youtube.com/watch?v=tMp1hZjuJ6o)
 
-### 260730 特別PV「TERRA IN SIGHT:PORTENTS」公開
+### 260730
 
 - ★[特別PV「TERRA IN SIGHT:PORTENTS」](https://www.youtube.com/watch?v=e_1p3kNDRkM)
 
@@ -1234,7 +1227,7 @@ author: "seserigm"
 
 - [イベントPV](https://www.youtube.com/watch?v=t0tjddlVfXQ)
 
-### 260813 「十字路」
+### 260813 特殊行動記録「十字路」
 
 - [イベントPV](https://www.youtube.com/watch?v=tOyn74f34nQ)
 - [アニメPV](https://www.youtube.com/watch?v=GtjIj78AJ_8)
